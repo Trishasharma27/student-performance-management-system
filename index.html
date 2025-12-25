@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Performance Management System</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Student Performance Management System</h2>
+
+<form action="/add" method="post">
+    <input type="text" name="roll" placeholder="Roll No" required>
+    <input type="text" name="name" placeholder="Name" required>
+
+    <input type="number" name="english" placeholder="English Marks" min="0" max="100" required>
+    <input type="number" name="maths" placeholder="Maths Marks" min="0" max="100" required>
+    <input type="number" name="science" placeholder="Science Marks" min="0" max="100" required>
+    <input type="number" name="computer" placeholder="Computer Marks" min="0" max="100" required>
+
+    <button type="submit">Add Student</button>
+</form>
+
+<table>
+    <tr>
+        <th>Roll</th>
+        <th>Name</th>
+        <th>English</th>
+        <th>Maths</th>
+        <th>Science</th>
+        <th>Computer</th>
+        <th>Percentage</th>
+        <th>Grade</th>
+        <th>Action</th>
+    </tr>
+
+    {% for roll, s in students.items() %}
+    <tr>
+        <td>{{ roll }}</td>
+        <td>{{ s.name }}</td>
+        <td>{{ s.english }}</td>
+        <td>{{ s.maths }}</td>
+        <td>{{ s.science }}</td>
+        <td>{{ s.computer }}</td>
+        <td>{{ s.percentage }}%</td>
+        <td>{{ s.grade }}</td>
+        <td><a href="/delete/{{ roll }}">Delete</a></td>
+    </tr>
+    {% endfor %}
+</table>
+
+</div>
+
+</body>
+</html>

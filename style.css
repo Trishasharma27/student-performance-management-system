@@ -1,0 +1,77 @@
+/* Page background */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #eaf7ef;   /* pastel green */
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    width: 98%;
+    margin: 30px auto;
+}
+
+/* Heading */
+h2 {
+    background-color: #ffffff;
+    border: 1px solid black;
+    padding: 14px;
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+/* Form */
+form {
+    background-color: #f3fcf6;
+    border: 1px solid black;
+    padding: 15px;
+    margin-bottom: 25px;
+}
+
+/* Inputs */
+form input {
+    padding: 10px;
+    margin: 6px;
+    width: 160px;
+    border: 1px solid black;
+}
+
+/* Button */
+form button {
+    padding: 10px 16px;
+    background-color: #c8f1d6;
+    border: 1px solid black;
+    cursor: pointer;
+}
+
+/* TABLE – IMPORTANT FIX */
+table {
+    width: 100%;
+    border-collapse: separate !important;   /* FORCE separation */
+    border-spacing: 20px 10px;              /* SPACE BETWEEN SUBJECTS */
+    background-color: #f3fcf6;
+    border: 1px solid black;
+}
+
+/* Table cells */
+th, td {
+    border: 1px solid black;
+    padding: 12px 20px;
+    text-align: center;
+}
+
+/* Header row */
+th {
+    background-color: #d1f2e1;
+    font-weight: bold;
+}
+
+/* Delete link */
+a {
+    text-decoration: none;
+    color: black;
+    border: 1px solid black;
+    padding: 6px 12px;
+    background-color: #e0f7ec;
+}
